@@ -8,7 +8,7 @@ export default function Page() {
       <View className="flex-1 px-4 py-7">
         <View className="flex-1">
           <Text className="text-[13px] font-medium text-neutral-600">
-            Welcome to SmartBank
+            Welcome to Regentis
           </Text>
           <Text className="mt-1.5 text-[34px] font-bold text-[#0C212C]">
             Managing your money has never been so easy

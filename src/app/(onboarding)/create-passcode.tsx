@@ -32,7 +32,7 @@ export default function CreatePasscodeScreen() {
             Create passcode
           </Text>
           <Text className="mt-2 text-[13px] font-medium text-neutral-600">
-            You’ll be able to log in to SmartBank using the following passcode.
+            You'll be able to log in to Regentis using the following passcode.
           </Text>
           <View className="flex-1  pt-16">
             <PinInput code={passcode} setCode={setPasscode} />
