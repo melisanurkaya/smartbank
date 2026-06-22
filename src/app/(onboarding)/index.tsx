@@ -44,12 +44,12 @@ export default function Page() {
           <Image
             style={{ resizeMode: "contain" }}
             className="w-full flex-1"
-            source={require("@/assets/welcome-to-smartbank.png")}
+            source={require("@/assets/welcome-to-regentis.png")}
           />
         </View>
         <View className="px-4">
           <Text className="mt-1 text-center text-[34px] font-bold text-white">
-            Welcome to SmartBank
+            Welcome to Regentis
           </Text>
           <Text className="mb-8 mt-2 text-center text-[13px] font-medium text-neutral-300">
             Spend, save and manage your money in one place. Your money is safe

@@ -72,7 +72,7 @@ export default function Page() {
               Login
             </Text>
             <Text className="mt-2 text-[13px] font-medium text-neutral-600">
-              Enter the email address you use to sign in to SmartBank.
+              Enter the email address you use to sign in to Regentis.
             </Text>
             <Controller
               control={control}
